@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vishek Masalia | Robotics &amp; Mechanical Engineering Portfolio</title>
-  <meta name="description" content="Portfolio of Vishek Masalia, M.S.E. Robotics student at Johns Hopkins University: haptic devices, robot-arm control, medical device hardware and Formula SAE hardware.">
+  <meta name="description" content="Portfolio of Vishek Masalia, M.S.E. Robotics student at Johns Hopkins University: robot learning, haptic devices, robot-arm control, medical device hardware and Formula SAE hardware.">
   <link rel="canonical" href="https://vishekm.github.io/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Vishek Masalia | Robotics &amp; Mechanical Engineering Portfolio">
-  <meta property="og:description" content="M.S.E. Robotics student at Johns Hopkins University. Selected projects in haptics, robot-arm control, medical device hardware and Formula SAE hardware.">
+  <meta property="og:description" content="M.S.E. Robotics student at Johns Hopkins University. Selected projects in robot learning, haptics, robot-arm control, medical device hardware and Formula SAE hardware.">
   <meta property="og:url" content="https://vishekm.github.io/">
   <meta property="og:image" content="https://vishekm.github.io/assets/img/social-card.png">
   <meta property="og:image:width" content="1200">
@@ -76,9 +76,8 @@
         <dl class="spec__rows">
           <div class="spec__row"><dt>Program</dt><dd>M.S.E. Robotics, Johns Hopkins University. Expected May 2027</dd></div>
           <div class="spec__row"><dt>Previous</dt><dd>B.S. Mechanical Engineering, University of Illinois Chicago. 2021–2024</dd></div>
-          <div class="spec__row"><dt>Selected work</dt><dd>Haptic interfaces · Robot-arm Cartesian control · Medical device hardware · Formula SAE hardware</dd></div>
-          <div class="spec__row"><dt>Current projects</dt><dd>
-            <a href="projects/lerobot-so101.html">LeRobot SO-101</a><br>
+          <div class="spec__row"><dt>Selected work</dt><dd>Robot learning (imitation learning) · Haptic interfaces · Robot-arm Cartesian control · Medical device hardware · Formula SAE hardware</dd></div>
+          <div class="spec__row"><dt>Current project</dt><dd>
             <a href="projects/aplc.html">APLC</a>
           </dd></div>
         </dl>
@@ -91,27 +90,9 @@
     <div class="container">
       <div class="wip">
         <div class="wip__head"><h2 class="label" id="current-title">Currently in progress</h2><span class="section__index">SEC. 00</span></div>
-        <div class="wip__grid">
+        <div class="wip__grid wip__grid--single">
 
-          <!-- content/projects/lerobot-so101.md -->
-          <article class="wip-card wip-card--media">
-            <div class="wip-card__body">
-              <div class="current__meta"><span class="status">In progress</span><span class="label">EN.601.698 · Fall 2026 · Team of 3</span></div>
-              <h3 class="wip-row__title"><a href="projects/lerobot-so101.html">LeRobot SO-101 Robot Learning</a></h3>
-              <p class="wip-row__text">Leader-follower SO-101 arms for robot learning: a human moves the leader arm and the follower reproduces the motion. Assembled and calibrated the arms with the team.</p>
-              <div class="wip-card__lists">
-                <div><span class="label">Done so far</span><ul><li>Both arms built</li><li>Joints calibrated</li><li>Leader-follower teleoperation working</li></ul></div>
-                <div><span class="label">Planned</span><ul><li>Camera-based perception</li><li>Demonstrations and policy training</li><li>Policy deployment on the arm</li></ul></div>
-              </div>
-            </div>
-            <figure class="wip-card__video">
-              <!-- VIDEO: web copy 540x960, 8.2 s, 0.83 MB (source: videos/LeRobot_SO_101_arm/LeRobot_SO_101_arm_calibration.mp4, 1080x1920, 20.8 MB). Autoplay, muted, looped. js/main.js pauses it for prefers-reduced-motion and shows controls. -->
-              <video autoplay muted loop playsinline preload="auto" width="540" height="960" poster="assets/img/home/lerobot-teleop-poster.jpg" aria-label="Leader-follower teleoperation: a hand moves the dark leader arm and the white follower arm copies it.">
-                <source src="assets/video/lerobot-teleop.mp4" type="video/mp4">
-              </video>
-              <figcaption class="fig-label">Fig. A · Teleoperation</figcaption>
-            </figure>
-          </article>
+          <!-- LeRobot SO-101 moved to Featured projects (PROJECT 01) when the course finished, 2026-12-01. -->
 
           <!-- content/projects/aplc.md (no images or videos exist; text-only by design) -->
           <article class="wip-card">
@@ -144,18 +125,44 @@
 
       <div class="projects">
 
-        <!-- PROJECT 01: content/projects/haptic-grasping-feedback.md -->
+        <!-- PROJECT 01: horl_portfolio_export/HORL_SUMMARY.md (Hands-On Robot Learning, completed Fall 2026). Placed first: most recent and strongest robotics evidence. -->
+        <article class="project-card reveal">
+          <figure class="project-card__media">
+            <a class="plate plate--portrait" href="projects/lerobot-so101.html" tabindex="-1" aria-hidden="true">
+              <!-- VIDEO: phone video, 720x1280 portrait, H.264 faststart, HDR tone-mapped to SDR (source: videos/LeRobot_SO_101_arm/Three_block_stack_successful.mp4). Cropped to the 4:3 plate by CSS (.plate--portrait). -->
+              <video autoplay muted loop playsinline preload="metadata" width="720" height="1280" poster="assets/img/lerobot-so101/three-block-tower-poster.jpg" aria-label="The white SO-101 arm stacks a red, a yellow and a purple block into a tower inside a blue tray on a black mat.">
+                <source src="assets/video/lerobot-three-block-tower.mp4" type="video/mp4">
+              </video>
+            </a>
+            <figcaption class="figcaption"><span class="fig-label">Fig. 01: Three-block tower</span><span>Phone video</span></figcaption>
+          </figure>
+          <div>
+            <div class="project-card__label">
+              <span class="project-card__num">PROJECT 01</span>
+              <span class="label">JHU · EN.601.698 · Fall 2026</span>
+            </div>
+            <h3 class="project-card__title"><a href="projects/lerobot-so101.html">Robot Learning on the SO-101: from Sense–Plan–Act to Imitation Learning</a></h3>
+            <p class="project-card__text">Taught a low-cost SO-101 arm with only a wrist camera to pick and place and to stack blocks: first with a calibrated sense–plan–act pipeline (11/13 trials), then with ACT imitation learning. Both ACT chunk sizes reached 64% (16/25) on a matched, STEP-analysed evaluation, and a DAgger-trained policy built full three-block towers in 5/6 compact-layout trials.</p>
+            <p class="project-card__role"><strong>Role · team of 3</strong>Led data collection, policy training, deployment and evaluation for the learned policies; computer vision (cube and tray detection) and camera calibration for the classical pick and place.</p>
+            <ul class="tag-list" aria-label="Tags">
+              <li class="tag">Imitation learning</li><li class="tag">ACT</li><li class="tag">DAgger</li><li class="tag">LeRobot</li><li class="tag">PyTorch</li><li class="tag">OpenCV</li><li class="tag">Inverse kinematics</li>
+            </ul>
+            <a class="link-arrow" href="projects/lerobot-so101.html" aria-label="View project: Robot Learning on the SO-101">View project <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <!-- PROJECT 02: content/projects/haptic-grasping-feedback.md -->
         <article class="project-card reveal">
           <figure class="project-card__media">
             <a class="plate plate--native" href="projects/haptic-grasping-feedback.html" tabindex="-1" aria-hidden="true">
               <!-- LOW-RES SOURCE: 606x462 px. Displayed at natural size (no upscaling). TODO: higher-res CAD render if available. -->
               <img src="assets/img/home/haptic-gripper-cad-annotated.png" width="606" height="462" loading="lazy" alt="Annotated CAD render of the haptic gripper: brushed DC motor, linear capstan, pulley, magnet, linkage, slider, fingerpads and Hapkit board mount.">
             </a>
-            <figcaption class="figcaption"><span class="fig-label">Fig. 01: Device CAD, annotated</span><span>Report Fig. 2</span></figcaption>
+            <figcaption class="figcaption"><span class="fig-label">Fig. 02: Device CAD, annotated</span><span>Report Fig. 2</span></figcaption>
           </figure>
           <div>
             <div class="project-card__label">
-              <span class="project-card__num">PROJECT 01</span>
+              <span class="project-card__num">PROJECT 02</span>
               <span class="label">JHU · EN.530.691 · 2025</span>
             </div>
             <h3 class="project-card__title"><a href="projects/haptic-grasping-feedback.html">Grasping Force Feedback for da Vinci Surgical Robots</a></h3>
@@ -168,18 +175,18 @@
           </div>
         </article>
 
-        <!-- PROJECT 02: content/projects/ur5e-autonomous-manipulation.md -->
+        <!-- PROJECT 03: content/projects/ur5e-autonomous-manipulation.md -->
         <article class="project-card reveal">
           <figure class="project-card__media">
             <a class="plate plate--fill" href="projects/ur5e-autonomous-manipulation.html" tabindex="-1" aria-hidden="true">
               <!-- SOURCE 601x533 px (replaced by Vishek 2026-10-10), (a)-(d) labels baked in. Fills plate height (~0.9x at 1440 px wide, no upscaling). -->
               <picture><source srcset="assets/img/home/ur5e-precision-evaluation-motion-opt.webp" type="image/webp"><img src="assets/img/home/ur5e-precision-evaluation-motion.png" width="601" height="533" loading="lazy" alt="Four photos of the UR5e arm and gripper approaching a white foam cube: above it, touching the top, mid-transition, and at a side face."></picture>
             </a>
-            <figcaption class="figcaption"><span class="fig-label">Fig. 02: Precision evaluation task, (a)–(d)</span><span>Real robot</span></figcaption>
+            <figcaption class="figcaption"><span class="fig-label">Fig. 03: Precision evaluation task, (a)–(d)</span><span>Real robot</span></figcaption>
           </figure>
           <div>
             <div class="project-card__label">
-              <span class="project-card__num">PROJECT 02</span>
+              <span class="project-card__num">PROJECT 03</span>
               <span class="label">JHU · EN.530.646 · 2025</span>
             </div>
             <h3 class="project-card__title"><a href="projects/ur5e-autonomous-manipulation.html">UR5e Autonomous Push-and-Place Manipulation</a></h3>
@@ -192,18 +199,18 @@
           </div>
         </article>
 
-        <!-- PROJECT 03: content/projects/clarifeye.md -->
+        <!-- PROJECT 04: content/projects/clarifeye.md -->
         <article class="project-card reveal">
           <figure class="project-card__media">
             <a class="plate" href="projects/clarifeye.html" tabindex="-1" aria-hidden="true">
               <!-- SOURCE 1003x1280 px (under 1200 px wide; portrait, cropped to 4:3 by CSS; appears AI-upscaled, no original exists). -->
               <img src="assets/img/home/clarifeye-prototype-on-phone.jpg" width="1003" height="1280" loading="lazy" alt="Hand holding a smartphone fitted with the 3D-printed Clarifeye prototype: a brown X–Y slider over the camera and a pink lens housing holding the condenser lens.">
             </a>
-            <figcaption class="figcaption"><span class="fig-label">Fig. 03: Prototype on phone</span><span>PLA, 20D condenser lens</span></figcaption>
+            <figcaption class="figcaption"><span class="fig-label">Fig. 04: Prototype on phone</span><span>PLA, 20D condenser lens</span></figcaption>
           </figure>
           <div>
             <div class="project-card__label">
-              <span class="project-card__num">PROJECT 03</span>
+              <span class="project-card__num">PROJECT 04</span>
               <span class="label">JHU · EN.520.427 · 2025</span>
             </div>
             <h3 class="project-card__title"><a href="projects/clarifeye.html">Clarifeye: Affordable AI-Based Fundus Imaging</a></h3>
@@ -216,18 +223,18 @@
           </div>
         </article>
 
-        <!-- PROJECT 04: content/projects/adaptable-pedal-box.md -->
+        <!-- PROJECT 05: content/projects/adaptable-pedal-box.md -->
         <article class="project-card reveal">
           <figure class="project-card__media">
             <a class="plate" href="projects/adaptable-pedal-box.html" tabindex="-1" aria-hidden="true">
               <!-- SOURCE 926x694 px after cropping white margins from the 1920x1080 original (under 1200 px wide). TODO: re-export CAD render at higher resolution. -->
               <img src="assets/img/home/pedal-box-cad-annotated.jpg" width="926" height="694" loading="lazy" alt="Annotated CAD render of the pedal box: brake and gas pedals, master cylinders, fluid reservoir mount, throttle sensors and stops, BOTS tab and baseplate.">
             </a>
-            <figcaption class="figcaption"><span class="fig-label">Fig. 04: Final pedal box CAD, annotated</span><span>BOTS = Brake-Overtravel Switch</span></figcaption>
+            <figcaption class="figcaption"><span class="fig-label">Fig. 05: Final pedal box CAD, annotated</span><span>BOTS = Brake-Overtravel Switch</span></figcaption>
           </figure>
           <div>
             <div class="project-card__label">
-              <span class="project-card__num">PROJECT 04</span>
+              <span class="project-card__num">PROJECT 05</span>
               <span class="label">UIC Senior Design · 2023–24</span>
             </div>
             <h3 class="project-card__title"><a href="projects/adaptable-pedal-box.html">Adaptable Pedal Box for FSAE Combustion and Electric Cars</a></h3>
@@ -239,7 +246,7 @@
             <a class="link-arrow" href="projects/adaptable-pedal-box.html" aria-label="View project: Adaptable Pedal Box for FSAE Combustion and Electric Cars">View project <span aria-hidden="true">→</span></a>
           </div>
         </article>
-        <!-- PROJECT 05: content/projects/autonomous-writing-device.md (promoted to featured by Vishek 2026-10-12) -->
+        <!-- PROJECT 06: content/projects/autonomous-writing-device.md (promoted to featured by Vishek 2026-10-12) -->
         <article class="project-card reveal">
           <figure class="project-card__media">
             <a class="plate plate--wide" href="projects/autonomous-writing-device.html" tabindex="-1" aria-hidden="true">
@@ -248,11 +255,11 @@
                 <source src="assets/video/writing-device-demo.mp4" type="video/mp4">
               </video>
             </a>
-            <figcaption class="figcaption"><span class="fig-label">Fig. 05: Demo run</span><span>MDF, 3D-printed parts</span></figcaption>
+            <figcaption class="figcaption"><span class="fig-label">Fig. 06: Demo run</span><span>MDF, 3D-printed parts</span></figcaption>
           </figure>
           <div>
             <div class="project-card__label">
-              <span class="project-card__num">PROJECT 05</span>
+              <span class="project-card__num">PROJECT 06</span>
               <span class="label">UIC · ME 250 · 2021</span>
             </div>
             <h3 class="project-card__title"><a href="projects/autonomous-writing-device.html">Autonomous Writing Device</a></h3>
@@ -365,7 +372,7 @@
           <ul class="area__skills">
             <li class="tag">ROS 2</li><li class="tag">MoveIt</li><li class="tag">Rviz</li><li class="tag">MATLAB RTDE</li><li class="tag">Robot Kinematics &amp; Dynamics</li><li class="tag">Motion Planning</li><li class="tag">Cartesian Control (IK, Resolved-Rate)</li><li class="tag">Closed-Loop Control</li>
           </ul>
-          <p class="area__used">Used in: <a href="projects/ur5e-autonomous-manipulation.html">UR5e push-and-place</a></p>
+          <p class="area__used">Used in: <a href="projects/ur5e-autonomous-manipulation.html">UR5e push-and-place</a>, <a href="projects/lerobot-so101.html">SO-101 robot learning</a> (IK, sense–plan–act)</p>
         </div>
         <div class="area">
           <span class="label">Area 02</span>
@@ -373,7 +380,7 @@
           <ul class="area__skills">
             <li class="tag">C++</li><li class="tag">C (Embedded)</li><li class="tag">Python</li><li class="tag">MATLAB</li><li class="tag">Linux (Ubuntu)</li>
           </ul>
-          <p class="area__used">Used in: <a href="projects/haptic-grasping-feedback.html">Haptic gripper</a> (C++), <a href="projects/ur5e-autonomous-manipulation.html">UR5e</a> (MATLAB)</p>
+          <p class="area__used">Used in: <a href="projects/haptic-grasping-feedback.html">Haptic gripper</a> (C++), <a href="projects/ur5e-autonomous-manipulation.html">UR5e</a> (MATLAB), <a href="projects/lerobot-so101.html">SO-101 robot learning</a> (Python, Linux)</p>
         </div>
         <div class="area">
           <span class="label">Area 03</span>
@@ -446,10 +453,11 @@
           <ul class="area__skills"><li class="tag">Optimal Control &amp; Constrained Optimization</li><li class="tag">Quadratic Programming</li><li class="tag">Model Predictive Control (MPC)</li></ul>
         </div>
         <div class="area area--course">
-          <div class="area__meta"><span class="label">Course 07</span><span class="status">In progress</span></div>
+          <div class="area__meta"><span class="label">Course 07</span></div>
           <h3>Hands-On Robot Learning</h3>
           <span class="label">Course topics</span>
-          <ul class="area__skills" aria-label="Course topics"><li class="tag">SO-101 Robotic Arm Assembly &amp; Calibration</li><li class="tag">Leader–Follower Teleoperation</li><li class="tag">Robot Learning &amp; Policy Deployment</li><li class="tag">Imitation Learning &amp; Dataset Collection</li></ul>
+          <ul class="area__skills" aria-label="Course topics"><li class="tag">SO-101 Assembly, Calibration &amp; Teleoperation</li><li class="tag">Sense–Plan–Act Manipulation</li><li class="tag">Imitation Learning &amp; Dataset Collection</li><li class="tag">Action Chunking with Transformers (ACT)</li><li class="tag">DAgger (Human-in-the-Loop Corrections)</li><li class="tag">STEP Sequential Policy Evaluation</li></ul>
+          <p class="area__used">Project: <a href="projects/lerobot-so101.html">Robot Learning on the SO-101</a></p>
         </div>
       </div>
     </div>

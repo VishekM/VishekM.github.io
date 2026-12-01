@@ -10,3 +10,8 @@ PortfolioFeb26.pdf
 videos/Autonomous Writing Device/Autonomous_writing_device_demo.mp4
 videos/Clarifeye/App_demo.mp4
 videos/LeRobot_SO_101_arm/LeRobot_SO_101_arm_calibration.mp4
+videos/LeRobot_SO_101_arm/Three_block_stack_successful.mp4
+
+# Hands-On Robot Learning source export (originals; web copies live in assets/)
+horl_portfolio_export/
+horl_portfolio_export.zip

@@ -504,3 +504,31 @@ a:hover { color: var(--c-accent); }
 
 /* <picture> wrappers for WebP copies: transparent to layout, so existing img rules apply unchanged */
 picture { display: contents; }
+
+/* 19c. Case-study video figures (LeRobot SO-101 page; reusable) */
+.cs-fig__frame video { width: 100%; height: auto; background: #000; }
+.cs-fig--video .cs-fig__frame { padding: 0; background: #000; }
+.cs-fig--portrait { width: 300px; max-width: 100%; }
+/* Portrait phone video in the hero: capped height, centred */
+.cs-fig--tall .cs-fig__frame video { width: auto; max-width: 100%; max-height: 640px; }
+
+/* Homepage card plate holding a portrait video: crop to the plate, biased toward the upper-middle (arm + tower) */
+.plate--portrait video { object-position: 50% 30%; }
+
+/* "View project" on homepage cards: filled button so it is not missed */
+.project-card .link-arrow {
+  background: var(--c-ink); color: #fff; border: 1px solid var(--c-ink); border-radius: var(--radius);
+  padding: 0.75rem 1.25rem; font-size: var(--fs-base); gap: var(--sp-3);
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.project-card .link-arrow:hover, .project-card .link-arrow:focus-visible { background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
+
+/* In-progress panel with a single card */
+.wip__grid--single { grid-template-columns: minmax(0, 1fr); }
+.wip__grid--single .wip-card__lists { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) { .wip__grid--single .wip-card__lists { grid-template-columns: 1fr; } }
+
+/* Three stats in a half-width column: one even row (stack on phones) */
+.stats--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.stats--3 .stat { padding: var(--sp-4); }
+@media (max-width: 560px) { .stats--3 { grid-template-columns: minmax(0, 1fr); } }
